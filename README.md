@@ -2,11 +2,11 @@ SearchResPapers
 
 Features
 
-✔ Dataset Loader
-✔ Embedding Service
-✔ FAISS Search
-✔ Semantic Search
-✔ NER
+ Dataset Loader
+ Embedding Service
+ FAISS Search
+ Semantic Search
+ NER
 
 
 Project Structure
