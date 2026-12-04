@@ -1,0 +1,10 @@
+
+    {
+    "python.defaultInterpreterPath": "C:\\Users\\mtech\\miniconda3\\envs\\searchrespapers\\python.exe",
+    "C_Cpp.files.exclude": {
+        
+        "**/.vscode": true,
+        "**/.vs": true
+    }
+}
+
